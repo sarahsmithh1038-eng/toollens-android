@@ -2,7 +2,7 @@
    Исправление 2.3.1: навигации кэшируются по своему URL; ответы с ошибкой не кэшируются;
    офлайн-фолбэк отдаёт index.html только для маршрутов приложения. */
 
-const CACHE_VERSION = "toollens-android-20261208T110452";
+const CACHE_VERSION = "toollens-android-20261208T111623";
 const APP_SHELL = [
   "./",
   "./index.html",
